@@ -1,0 +1,8 @@
+{
+  "name": "steam-enhanced-linux-companion",
+  "common_name": "Steam Enhanced Linux Companion",
+  "description": "Makes Steam Enhanced's Window backdrop > Desktop work on Linux. Steam's background turns see-through; your compositor does the blur.",
+  "version": "0.2.0",
+  "useBackend": true,
+  "backendType": "lua"
+}
