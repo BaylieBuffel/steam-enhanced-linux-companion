@@ -33,3 +33,7 @@ The blur comes from the compositor. The theme's files are not changed.
 - Toasts and in-game overlay windows are not included.
 - **Game art + Desktop** keeps the main window on game art, as the theme intends.
 - A Steam update can change the patched line. The main window then goes back to solid.
+
+## License
+
+[MIT](LICENSE)
